@@ -102,7 +102,7 @@ https://ftp.osuosl.org/pub/xiph/releases/flac/flac-1.3.2.tar.xz
 https://ftp.osuosl.org/pub/xiph/releases/speex/speex-1.2.0.tar.gz
 https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/openjpeg2/2.1.2-1.1+deb9u2build0.1/openjpeg2_2.1.2.orig.tar.gz
 https://archive.debian.org/debian/pool/main/o/opencore-amr/opencore-amr_0.1.3.orig.tar.gz
-https://www.wavpack.com/wavpack-5.1.0.tar.bz2
+http://deb.debian.org/debian/pool/main/w/wavpack/wavpack_5.4.0.orig.tar.bz2
 https://archive.ubuntu.com/ubuntu/pool/universe/v/vo-aacenc/vo-aacenc_0.1.3.orig.tar.gz
 https://downloads.sourceforge.net/libcddb/libcddb-1.3.2.tar.bz2
 https://ftp.gnu.org/gnu/libcdio/libcdio-2.0.0.tar.bz2
@@ -247,7 +247,7 @@ fi
     build_auto speex-1.2.0.tar.gz "$BUILD/speex-1.2.0"
 
 [ -f "$PKG/lib/libwavpack.a" ] ||
-    build_auto wavpack-5.1.0.tar.bz2 "$BUILD/wavpack-5.1.0"
+    build_auto wavpack_5.4.0.orig.tar.bz2 "$BUILD/wavpack-5.4.0"
 
 [ -f "$PKG/lib/libvo-aacenc.a" ] ||
     build_auto vo-aacenc_0.1.3.orig.tar.gz "$BUILD/vo-aacenc-0.1.3"
